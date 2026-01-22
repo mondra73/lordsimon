@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lord Simon Tienda │ Online</title>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css"
+        integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/normalize.css">
+    <script src='js/index.js'></script>
+</head>
+<body onload="loadShirts()">
+    <header class="home-accesorios">
+        <div class="barra">
+            <div class="logo">
+                <a href="index.html"><img src="img/logo.png" alt="imagen logo"></a>
+            </div>
+
+            <div class="nosotros">
+                <a href="remeras.html">Remeras</a>
+                <a href="accesorios.html">Accesorios</a>
+                <a href="nosotros.html">Nosotros</a>
+                
+                <a href="https://open.spotify.com/user/t1jhctg6sxkbhz4ffqokwb5wi?si=QOHzEJkiQwiwUe_t9OtDIA"
+                    target="_blank"><i class="fab fa-spotify"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <div class="contenido">
+        <ul class="remeras imagenes" id='listShirts'>
+        </ul>
+    </div>
+    <!-- <div class="contenido">
+        <ul class="remeras imagenes" id='listShirts'>
+            <li class="remera">
+                <div class="accesorio1 propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Skull With Crown</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio2 propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Skull With Crown</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio3 propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Skull With Crown</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio4 propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Ride or Dies</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio5 propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Razor • Suela y Negro</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio6 propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Ride or Dies</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio7 propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Razor • Bordo</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio8 propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Razor • Bordo</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio9 propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Razor • Negro</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio10  propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Razor • Negro</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio11  propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Razor • Negro</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio12  propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Razor • Negro</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio13 propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Razor • Negro</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio14 propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Ride or Dies • Suela</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio15  propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Ride or Dies • Suela</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio16  propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Ride or Dies • Suela</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio17  propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Trucker</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio18  propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Trucker</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio19  propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Trucker</h2>
+            </li>
+            <li class="remera">
+                <div class="accesorio20  propiedad-imagen"></div>
+                <h2 class="boton-remera sombreado">LS • Trucker</h2>
+            </li>
+        </ul>
+    </div> -->
+
+
+    <footer class="footer">
+        <div class="logo">
+            <a href="index.html"><img src="img/logo.png" alt="imagen logo"></a>
+        </div>
+        <div class="coop">
+            <p>Todos los Derechos Reservados <i class="far fa-copyright"></i></p>
+        </div>
+        <div class="contacto">
+            <div class="iconos">
+                <a href="https://www.instagram.com/lordsimonrockdesign/"
+                target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/lordsimonrockdesign13"
+                target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="contacto.html"><i class="far fa-envelope"></i></a>
+                
+            </div>
+            
+            <div class="celular">         
+                <i class="fas fa-phone-alt"> 341-3225941</i> 
+            </div>
+             
+        </div>
+    </footer>
+
+</body>
+</html>

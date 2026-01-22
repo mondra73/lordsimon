@@ -1,0 +1,463 @@
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+    /** 1rem = 10px **/
+  }
+  *,
+  *:before,
+  *:after {
+    box-sizing: inherit;
+  }
+
+  :root {
+    --colorprimario: #e39c5e;
+  }
+  
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  
+  }
+  .sombreado {
+    -webkit-box-shadow: 9px 11px 8px -2px rgba(0,0,0,0.75);
+    -moz-box-shadow: 9px 11px 8px -2px rgba(0,0,0,0.75);
+    box-shadow: 9px 11px 8px -2px rgba(0,0,0,0.75);
+  }
+ 
+  .home {
+    background-image: url(../img/principal.jpg);
+    height: 100vh;
+    width: 100%;
+    background-position: center center;
+    background-size: cover;  
+  }
+
+   /* -------------- Header --------------- */
+.barra {
+  display: flex;
+  justify-content: space-between;
+  height: 9rem;
+  background-repeat: no-repeat;
+  background-position: center;  
+  background-color: #272727;
+  opacity: .8;
+  align-items: center;
+}
+.logo {
+  width: 20rem;
+  height: 9rem;
+}
+.logo img {
+  max-width: 80%;
+  padding: 1rem 1rem 1rem 2rem;
+}
+.nosotros {
+  padding-right: 5rem;
+  
+}
+.nosotros a {
+    padding: 2rem;
+    font-size: 2rem;
+    text-decoration: none;
+    color: var(--colorprimario);
+  }
+.nosotros a:hover {
+    color: white;
+    transition: .5s;
+  }
+
+  @media (max-width: 768px) {
+    .barra{
+      height: 24rem;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+      }    
+      .nosotros {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        padding: .1rem;
+        margin: 0.1rem;
+        width: 100%;
+        line-height: 4rem;
+      }
+      .nosotros a {
+        padding: 0;
+      }
+  }
+    .logo {
+      text-align: center;
+      height: 11rem; 
+    }
+    .logo img {
+      max-width: 95%; 
+    }
+  
+/* ------------------- Fin Header ---------------*/
+
+.contenido {
+  max-width: 100%;
+  width: 100%;
+  margin: 0 auto;
+  padding: 1rem 12rem 5rem;
+  background-color: #565150;
+  
+}
+@media (max-width: 768px) {
+  .contenido {
+    padding: 4rem 1rem;
+  }
+}
+img {
+  max-width: 100%;
+}
+.titulo h1 {
+  color: var(--colorprimario);
+  text-shadow: 0.1em 0.2em #333;
+  text-align: center;
+  padding: 1rem;
+  font-size: 3rem;
+}
+
+.imagenes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 3rem;
+  min-height: 300px;
+}
+
+.imagen1 {
+  background-image: url(../img/principal1.jpeg);
+  grid-column: 1 / 3;
+  grid-row: 1 / 4;
+  background-size: cover;
+  background-position: center center;
+  height: 50rem;
+  border-radius: 3rem;
+}
+
+.imagen2 {
+  background-image: url(../img/principal2.jpeg);
+  background-size: cover;
+  background-position: center center;
+  height: 50rem;
+  border-radius: 3rem;
+  grid-row: 4 / 5;
+  grid-column: -3 / -1;
+}
+.imagen3 {
+  background-image: url(../img/calavera.jpg);
+  background-size: 60%;
+  background-repeat: no-repeat;
+  background-color: black;
+  background-position: center center;
+  height: 50rem;
+  border-radius: 3rem;
+  grid-row: 5 / 6;
+  grid-column: -3 / -1;
+  opacity: .9;
+  
+}
+@media (min-width: 768px) {
+  .imagen2{
+    grid-row: 4 / 5;
+    grid-column: -3 / -2;
+  }
+  .imagen3 {
+    grid-row: 4 / 5;
+    grid-column: -2 / -1;
+  }
+}  
+
+/* ---------------- Footer ----------------*/
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 12rem;
+  background-color: #272727;
+}
+.coop {
+  justify-content: center;
+  
+}
+.coop p {
+  font-size: 1.8rem;
+  color: var(--colorprimario);
+  text-shadow: 0.1em 0.2em #333;
+}
+.contacto {
+  text-align: center;
+  justify-content: right;
+  padding-right: 5rem;
+  font-size: 1.8rem;
+  height: 9rem;
+}
+.iconos {
+  padding: 1rem; 
+}
+.iconos a {
+  color: var(--colorprimario);
+  font-size: 2.5rem;
+  margin: 1.5rem;
+}
+.iconos a:hover {
+    color: white;
+    transition: .5s;
+}
+
+.iconos a :focus i, .iconos a:hover i, /* font awesome */
+.iconos a :focus i, .iconos a:hover i:before /* ionicons */
+ {
+  -webkit-transform: scale(1.5);
+          transform: scale(1.5);
+  }
+  
+@media (max-width: 768px) {
+  .footer {
+      height: 23rem;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+      
+  }
+  .logo {
+    width: 16rem;
+    height: 8rem;
+  }
+  .contacto {
+    padding: 0;
+  }
+}
+.celular i {
+  padding: .7rem;
+  font-weight: 400;
+  color: var(--colorprimario);
+}
+
+/* --------------------- Fin Footer ------------------*/
+
+/*--------------------- Remeras Html ------------------*/
+
+.home-remeras {
+  background-image: url(../img/harley-torino.jpg);
+  height: 100vh;
+
+  background-position: center center;
+  background-size: cover;  
+}
+.caja-flotante {
+  display: flex;
+  border-radius: 1rem;
+  text-decoration: none;
+  justify-content: center;
+  background-color: black;
+  color: var(--colorprimario);
+  opacity: .7;
+  height: 8rem;
+  text-align: center;
+  padding: 2rem;
+  margin: -10rem auto 1rem;
+  width: 40%;
+  font-weight: 600;
+  font-size: 3rem;
+}
+.caja-flotante:hover {
+    color: white;
+    transition: .5s;
+}
+
+@media (max-width: 768px) {
+  .caja-flotante {
+    width: 95%;
+  }
+}
+.remeras {
+  list-style: none;
+  /* height: 230rem; */
+  padding: 0;
+}
+.propiedad-imagen {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 2rem;
+  height: 100%;
+  margin-bottom: 1rem;
+}
+.remera {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  height: 45rem;
+}
+.remera:hover {
+  transform: scale(1.1);
+}
+.boton-remera {
+  text-decoration: none;
+  background-color: black;
+  opacity: .6;
+  color: var(--colorprimario);
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 600;
+  padding: 1rem;
+  border-radius: 1rem;
+  width: 60%;
+  margin: auto;
+}
+.boton-remera:hover {
+    color: white;
+    transition: .5s;
+}
+@media (max-width: 768px) {
+    .boton-remera {
+      width: 100%;
+    }
+}
+
+.remera1 {
+  background-image: url(../img/lordBike1.jpg);
+}
+.remera2 {
+  background-image: url(../img/lordBoxer1.jpg);
+}
+.remera3 {
+  background-image: url(../img/lordHD1.jpg);
+}
+.remera4 {
+  background-image: url(../img/lordRolling1.jpg);
+}
+.remera5 {
+  background-image: url(../img/lordViejoS1.jpg);
+}
+
+.logo1 {
+  background-image: url(../img/torino-vertical.jpg);
+  grid-column: 2 / 3;
+  grid-row: 1 / 3; 
+}
+.logo2 {
+  background-image: url(../img/triumph.jpg);
+  border-radius: 2rem;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  grid-column: 1 / 2;
+  grid-row: 3 / 5;
+  
+}
+.logo3 {
+  background-image: url(../img/ruta.jpg);
+  border-radius: 2rem;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+@media (max-width: 768px) {
+    .remeras {
+      display: flex;
+      flex-direction: column;
+    }
+    .logo1, .logo2, .logo3 {
+      display: none;
+    }
+}
+/* ----------------------- Fin Remeras Html ---------------------------*/
+
+/* ----------------------- Accesorios Html ---------------------------*/
+
+.home-accesorios {
+  background-image: url(../img/llavero.jpg);
+  height: 100vh;
+  background-position: center center;
+  background-size: cover; 
+}
+
+/* ----------------------- Fin Accesorios Html ---------------------------*/
+
+/* ----------------------- Nosotross Html ---------------------------*/
+
+.home-nosotros {
+  background-image: url(../img/homenosotros.jpg);
+  height: 100vh;
+  background-position: center center;
+  background-size: cover; 
+}
+.img-presentacion {
+  background-image: url(../img/nosotros.jpg);
+  background-size: 50%;
+  background-repeat: no-repeat;
+  background-position: center center;
+  height: 50rem;
+  border-radius: 2rem;
+}
+
+/* ----------------------- Fin Nosotros Html ---------------------------*/
+
+/* ----------------------- Accesorios Html ---------------------------*/
+
+.accesorio1 {
+  background-image: url(../img/billetera1.jpg);
+}
+.accesorio2 {
+  background-image: url(../img/billetera2.jpg);
+}
+.accesorio3 {
+  background-image: url(../img/billetera3.jpg);
+}
+.accesorio4 {
+  background-image: url(../img/llavero1.jpg);
+}
+.accesorio5 {
+  background-image: url(../img/llavero2.jpg);
+}
+.accesorio6 {
+  background-image: url(../img/llavero3.jpg);
+}
+.accesorio7 {
+  background-image: url(../img/gorra1.jpg);
+}
+.accesorio8 {
+  background-image: url(../img/gorra2.jpg);
+}
+.accesorio9 {
+  background-image: url(../img/gorra3.jpg);
+}
+.accesorio10 {
+  background-image: url(../img/gorra4.jpg);
+}
+.accesorio11 {
+  background-image: url(../img/gorra5.jpg);
+}
+.accesorio12 {
+  background-image: url(../img/gorra6.jpg);
+}
+.accesorio13 {
+  background-image: url(../img/gorra7.jpg);
+}
+.accesorio14 {
+  background-image: url(../img/gorra8.jpg);
+}
+.accesorio15 {
+  background-image: url(../img/gorra9.jpg);
+}
+.accesorio16 {
+  background-image: url(../img/gorra10.jpg);
+}
+.accesorio17 {
+  background-image: url(../img/gorra11.jpg);
+}
+.accesorio18 {
+  background-image: url(../img/gorra12.jpg);
+}
+.accesorio19 {
+  background-image: url(../img/gorra13.jpg);
+}
+.accesorio20 {
+  background-image: url(../img/gorra14.jpg);
+}
+
+/* ----------------------- Fin Accesorios Html ---------------------------*/
